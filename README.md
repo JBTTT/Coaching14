@@ -8,7 +8,7 @@ Group activity to familiarize with git
 4. `git add <filename>` 
 5. `git reset <filename>`
 6. `git commit -m "<Testing 1234567890>"`
-7. `git log`
+7. `git log` hello hello
 8. `git branch <branch name>` this is a commit
 9. `git checkout <branch name>`
 10. `git merge <branch name>`
