@@ -7,7 +7,7 @@ Group activity to familiarize with git
 3. `git diff`
 4. `git add <filename>` 
 5. `git reset <filename>`
-6. `git commit -m "<descriptive message>"` oh no, conflict
+6. `git commit -m "<descriptive message>"` I insist on this commit
 7. `git log`
 8. `git branch <branch name>` this is a commit
 9. `git checkout <branch name>`
