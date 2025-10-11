@@ -6,7 +6,7 @@ Group activity to familiarize with git
 2. `git status` - shows changes made to repository, categorised by tracked/untracked.
 3. `git diff`
 4. `git add <filename>` this is a feature
-5. `git reset <filename>`
+5. `git reset <filename>` this is add on feature
 6. `git commit -m "<Testing 1234567890>"`
 7. `git log` hello hello
 8. `git branch <branch name>` this is a commit
